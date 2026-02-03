@@ -1,0 +1,38 @@
+# Byte-code files
+*.pyc
+__pycache__/
+# for example
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+
+.DS_Store
+
+
+# IDE specific files and directories
+.idea/  # for PyCharm
+.vscode/ # for VS Code
+*.swp   # for Vim
+
+# Distribution / packaging
+.Python
+build/
+dist/
+wheels/
+*.egg-info/
+*.whl
+
+# Tests and coverage
+.coverage
+htmlcov/
+
+# Local configuration files
+.env
+.flaskenv
+config.json
+
+# Operating System files
+.DS_Store # macOS
+Thumbs.db # Windows
